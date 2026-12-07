@@ -1,0 +1,12 @@
+{
+  "name": "0x0studioss-youtube-growth-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "YouTube public channel stats collector and lightweight dashboard",
+  "scripts": {
+    "poll": "node poll.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
