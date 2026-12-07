@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>0x0studioss • YouTube Paneli</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#0d1117;color:#e6edf3;font:16px system-ui,sans-serif}
+    main{max-width:980px;margin:40px auto;padding:20px}.top{display:flex;gap:16px;align-items:center;margin-bottom:28px}
+    img{width:76px;height:76px;border-radius:50%;object-fit:cover;background:#222}.muted{color:#9da7b3}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+    .card{background:#161b22;border:1px solid #30363d;border-radius:14px;padding:18px}
+    .num{font-size:30px;font-weight:700;margin-top:8px}.videos{margin-top:24px}
+    a{color:#79c0ff;text-decoration:none}li{padding:12px 0;border-bottom:1px solid #30363d}
+    button{background:#238636;color:white;border:0;padding:10px 14px;border-radius:8px;cursor:pointer}
+  </style>
+</head>
+<body><main>
+  <div class="top"><img id="avatar" alt=""><div><h1 id="title">0x0studioss</h1><a href="https://www.youtube.com/@0x0studioss" target="_blank" rel="noreferrer">YouTube kanalını aç ↗</a><div id="updated" class="muted">İstatistikler yükleniyor…</div></div></div>
+  <div class="grid">
+    <section class="card"><div class="muted">Abone</div><div class="num" id="subs">—</div></section>
+    <section class="card"><div class="muted">Toplam görüntülenme</div><div class="num" id="views">—</div></section>
+    <section class="card"><div class="muted">Video sayısı</div><div class="num" id="count">—</div></section>
+  </div>
+  <section class="videos card"><h2>Son videolar</h2><ul id="videos"><li>Veriler bekleniyor…</li></ul></section>
+  <p class="muted">Veriler YouTube Data API üzerinden alınır. Güncelleme sıklığı GitHub Actions zamanlamasına bağlıdır; tam 5 dakika garantisi yoktur.</p>
+  <button onclick="loadStats()">Yenile</button>
+</main>
+<script>
+async function loadStats(){
+  try{
+    const r=await fetch('./stats.json?t='+Date.now());
+    if(!r.ok) throw new Error('Henüz veri dosyası oluşmadı.');
+    const d=await r.json();
+    document.getElementById('title').textContent=d.channel.title;
+    document.getElementById('avatar').src=d.channel.thumbnail||'';
+    document.getElementById('subs').textContent=d.channel.subscribers===null?'Gizli':d.channel.subscribers.toLocaleString('tr-TR');
+    document.getElementById('views').textContent=d.channel.views.toLocaleString('tr-TR');
+    document.getElementById('count').textContent=d.channel.videoCount.toLocaleString('tr-TR');
+    document.getElementById('updated').textContent='Son güncelleme: '+new Date(d.updatedAt).toLocaleString('tr-TR');
+    document.getElementById('videos').innerHTML=(d.videos||[]).map(v=>'<li><a target="_blank" rel="noreferrer" href="'+v.url+'">'+escapeHtml(v.title)+'</a><div class="muted">'+v.views.toLocaleString('tr-TR')+' görüntülenme · '+new Date(v.publishedAt).toLocaleDateString('tr-TR')+'</div></li>').join('')||'<li>Henüz video bulunamadı.</li>';
+  }catch(e){document.getElementById('updated').textContent=e.message}
+}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+loadStats();
+</script></body></html>
