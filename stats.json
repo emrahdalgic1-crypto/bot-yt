@@ -3,7 +3,7 @@
     "title": "0x0",
     "handle": "@0x0studioss",
     "url": "https://www.youtube.com/@0x0studioss",
-    "subscribers": 49,
+    "subscribers": 48,
     "hiddenSubscriberCount": false,
     "views": 8,
     "videoCount": 2,
@@ -15,7 +15,7 @@
       "title": "Editör ve Moderetör alımları başlamıştır.",
       "publishedAt": "2026-12-07T15:02:07Z",
       "url": "https://www.youtube.com/watch?v=QfksuzVjdcs",
-      "views": 747,
+      "views": 1010,
       "likes": 2,
       "comments": 4
     },
@@ -24,11 +24,11 @@
       "title": "0x0 Sunar",
       "publishedAt": "2026-12-06T20:07:48Z",
       "url": "https://www.youtube.com/watch?v=bI8694ROEwE",
-      "views": 369,
+      "views": 389,
       "likes": 4,
       "comments": 2
     }
   ],
-  "updatedAt": "2026-12-07T21:00:08.003Z",
+  "updatedAt": "2026-12-07T22:02:20.301Z",
   "note": "Public YouTube Data API statistics. Private YouTube Analytics data is not included."
 }
