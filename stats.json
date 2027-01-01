@@ -6,20 +6,29 @@
     "subscribers": 49,
     "hiddenSubscriberCount": false,
     "views": 1640,
-    "videoCount": 1,
+    "videoCount": 2,
     "thumbnail": "https://yt3.ggpht.com/v3CcjbYyR_W69CVTmbaw7OWrNnnuokYTwEC5uoeFJbbl1L7jAYldC_wqSbGmgV3cG8Ag-58QAA=s800-c-k-c0x00ffffff-no-rj"
   },
   "videos": [
+    {
+      "id": "hqa40B2IJfg",
+      "title": "New film vs. 0x0",
+      "publishedAt": "2027-01-01T14:42:55Z",
+      "url": "https://www.youtube.com/watch?v=hqa40B2IJfg",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
     {
       "id": "zmpOyNyk9WM",
       "title": "New film vs. 0x0",
       "publishedAt": "2027-01-01T14:40:15Z",
       "url": "https://www.youtube.com/watch?v=zmpOyNyk9WM",
-      "views": 0,
+      "views": 79,
       "likes": 0,
       "comments": 0
     }
   ],
-  "updatedAt": "2027-01-01T14:40:19.466Z",
+  "updatedAt": "2027-01-01T15:32:47.835Z",
   "note": "Public YouTube Data API statistics. Private YouTube Analytics data is not included."
 }
