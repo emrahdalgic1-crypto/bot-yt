@@ -15,7 +15,7 @@
       "title": "New film vs. 0x0",
       "publishedAt": "2027-01-01T14:42:55Z",
       "url": "https://www.youtube.com/watch?v=hqa40B2IJfg",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "comments": 0
     },
@@ -24,11 +24,11 @@
       "title": "New film vs. 0x0",
       "publishedAt": "2027-01-01T14:40:15Z",
       "url": "https://www.youtube.com/watch?v=zmpOyNyk9WM",
-      "views": 289,
+      "views": 290,
       "likes": 1,
       "comments": 0
     }
   ],
-  "updatedAt": "2027-01-02T12:04:39.643Z",
+  "updatedAt": "2027-01-02T12:51:48.897Z",
   "note": "Public YouTube Data API statistics. Private YouTube Analytics data is not included."
 }
